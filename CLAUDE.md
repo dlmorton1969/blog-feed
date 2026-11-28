@@ -30,6 +30,7 @@ He represents buyers and sellers, with a focus on luxury homes and personalized 
    - Where it fits, link 1 earlier post from this repo's feed by its live title on DavidMortonSoldIt.com/blog only if you know the URL; never guess URLs.
    - Slug: lowercase words with single hyphens, under 60 chars, keyword-led (e.g. `marvin-nc-homes-for-sale-guide`).
    If David asks for a specific topic, use the closest unused keyword, or add a new row to the map first.
+   Before running `next`, check topics.md: a queued topic from David takes priority (see topics.md).
 2. Research with web search. Every number (prices, days on market, inventory, rates) must come from a
    source retrieved in this run (Canopy MLS / Canopy Realtor Association, Redfin, Realtor.com, NAR,
    Freddie Mac, official town/county sites). Name the source and month in the text and link it.
